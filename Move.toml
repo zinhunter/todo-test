@@ -1,0 +1,6 @@
+[package]
+name = "Todo"
+edition = "2024.beta"
+
+[addresses]
+todo = "0x0"
